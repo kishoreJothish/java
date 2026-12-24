@@ -1,0 +1,26 @@
+package string;
+import java.util.*;
+public class panagram {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner (System.in);
+		System.out.println("Enter a Sentence:");
+		String s = sc.nextLine();
+		s = s.toLowerCase();
+		boolean pangram = true;
+		for(char ch ='a'; ch <= 'z'; ch++) {
+			if(s.indexOf(ch)==-1) {
+				pangram=false;
+				break;
+				
+			}
+		}
+		if(pangram) {
+			System.out.println("Pangram");
+			
+		}else {
+			System.out.println("Not pangram");
+		}
+	}
+
+}
